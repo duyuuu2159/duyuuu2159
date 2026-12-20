@@ -9,6 +9,7 @@ I build small, useful software that stays understandable after the demo: local-f
 [![FridgeFlow](https://img.shields.io/github/actions/workflow/status/duyuuu2159/fridgeflow/test.yml?label=FridgeFlow%20CI&logo=github)](https://github.com/duyuuu2159/fridgeflow/actions)
 [![EnvLedger](https://img.shields.io/github/actions/workflow/status/duyuuu2159/envledger/tests.yml?label=EnvLedger%20CI&logo=github)](https://github.com/duyuuu2159/envledger/actions)
 [![MIT licensed](https://img.shields.io/badge/license-MIT-2ea44f.svg)](https://opensource.org/license/mit)
+[![Profile checks](https://github.com/duyuuu2159/duyuuu2159/actions/workflows/profile-check.yml/badge.svg)](https://github.com/duyuuu2159/duyuuu2159/actions/workflows/profile-check.yml)
 
 ## Featured work
 
