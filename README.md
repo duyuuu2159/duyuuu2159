@@ -22,7 +22,7 @@ I build small, useful software that stays understandable after the demo: local-f
 | [RepoMeter](https://github.com/duyuuu2159/repometer) | Git size budgets and snapshot reports that explain what made a repository heavier. | Python · Git |
 | [FairCoil](https://github.com/duyuuu2159/faircoil) | Fair multi-round seating plans that minimize repeat pairings and export route cards. | Python · optimization |
 
-Explore the [full repository collection](https://github.com/duyuuu2159?tab=repositories) for more focused tools, experiments, and small web apps.
+Browse the [curated project directory](./PROJECTS.md) to explore all 41 public projects by use case.
 
 ## Engineering principles
 
