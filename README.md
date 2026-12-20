@@ -32,6 +32,10 @@ I build small, useful software that stays understandable after the demo: local-f
 
 `Python` · `TypeScript` · `JavaScript` · `SQLite` · `GitHub Actions` · `PWA` · `CLI design` · `data validation`
 
+## Quality notes
+
+A compact view of test matrices, verification habits, and where to start: [QUALITY.md](./QUALITY.md).
+
 ## Current focus
 
 Polishing a compact portfolio of open-source products: stronger documentation, dependable CI, accessible interfaces, and examples that let a new user reach a useful result in minutes.
