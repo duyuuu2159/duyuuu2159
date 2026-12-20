@@ -1,3 +1,5 @@
+![Duyu — offline-first tools](./assets/profile-banner.svg)
+
 # Duyu
 
 ### Offline-first tools · practical automation · playful web apps
