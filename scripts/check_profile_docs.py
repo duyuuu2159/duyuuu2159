@@ -11,13 +11,13 @@ QUALITY = ROOT / "QUALITY.md"
 PROJECTS = ROOT / "PROJECTS.md"
 BANNER = ROOT / "assets" / "profile-banner.svg"
 EXPECTED_REPOSITORIES = {
-    "branchglass", "captionforge", "chordharbor", "cuebreeze", "driftregatta",
+    "branchglass", "cachelift", "captionforge", "chordharbor", "cuebreeze", "driftregatta",
     "duyu-chat-workbench", "envledger", "faircoil", "flowatlas", "foldcrate",
     "foliofold", "frameport", "fridgeflow", "gridglyph", "inkmotion", "kerfwise",
     "lanternloop", "logweave", "loomlogic", "lorerail", "marginmap", "opensource-lab",
     "prismpress", "pulseweft", "recallpier", "reliefmint", "repometer", "ridgeprint",
     "sheetstitch", "shelfdelta", "shoalpack", "snapfolio", "springyard", "stackgarden",
-    "takeboard", "tileloom", "timbregrove", "topoquilt", "tracklens", "weekwheel", "yuchao",
+    "takeboard", "tileloom", "timbregrove", "topoquilt", "tracklens", "weekwheel",
 }
 
 
@@ -34,9 +34,14 @@ def main() -> None:
     for expected in ("./assets/profile-banner.svg", "./QUALITY.md", "./PROJECTS.md"):
         if expected not in readme:
             fail(f"README is missing link {expected}")
-    if "Reliability snapshot" not in quality:
+    for label, document in (("README", readme), ("quality guide", quality), ("project directory", projects)):
+        if not re.search(r"[\u4e00-\u9fff]", document):
+            fail(f"{label} is missing Chinese content")
+        if "github.com/duyuuu2159/yuchao" in document.lower():
+            fail(f"{label} includes a repository outside this curated portfolio")
+    if "可靠性概览" not in quality:
         fail("quality guide is missing its reliability section")
-    if "currently declare the MIT License" not in projects:
+    if "请以每个仓库中的 `LICENSE` 文件为准" not in projects:
         fail("project directory is missing its license note")
 
     try:
@@ -47,7 +52,7 @@ def main() -> None:
     project_pattern = re.compile(
         r"^- \[\*\*(?P<name>[a-z0-9-]+)\*\*\]"
         r"\(https://github\.com/duyuuu2159/(?P<target>[a-z0-9-]+)\)"
-        r" — .+ \*\(.+\)\*$"
+        r" — .+ ?\*\(.+\)\*$"
     )
     links: list[str] = []
     for line in projects.splitlines():
@@ -66,9 +71,11 @@ def main() -> None:
         missing = sorted(EXPECTED_REPOSITORIES - actual_repositories)
         unexpected = sorted(actual_repositories - EXPECTED_REPOSITORIES)
         fail(f"repository set mismatch; missing={missing}, unexpected={unexpected}")
+    if len(links) != 41:
+        fail(f"expected 41 curated repositories, found {len(links)}")
 
     category_matches = list(
-        re.finditer(r"^## .+ \((\d+)\)$", projects, re.MULTILINE)
+        re.finditer(r"^## .+[（(](\d+)[）)]$", projects, re.MULTILINE)
     )
     if len(category_matches) != 6:
         fail(f"expected 6 project categories, found {len(category_matches)}")
