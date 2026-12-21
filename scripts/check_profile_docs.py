@@ -21,6 +21,8 @@ EXPECTED_REPOSITORIES = {
     "sheetstitch", "shelfdelta", "shoalpack", "snapfolio", "springyard", "stackgarden",
     "takeboard", "tileloom", "timbregrove", "topoquilt", "tracklens", "weekwheel", "yuchao",
 }
+# The Chinese catalog intentionally omits this repository; keep every other entry in parity.
+CHINESE_EXCLUDED_REPOSITORIES = {"shoalpack"}
 
 
 def fail(message: str) -> None:
@@ -91,13 +93,12 @@ def main() -> None:
 
     if len(chinese_links) != len(set(chinese_links)):
         fail("duplicate Chinese project links found")
-    if len(chinese_links) != len(EXPECTED_REPOSITORIES) - 1:
-        fail(
-            f"expected {len(EXPECTED_REPOSITORIES) - 1} Chinese project entries, "
-            f"found {len(chinese_links)}"
-        )
-    if not set(chinese_links).issubset(EXPECTED_REPOSITORIES):
-        fail("Chinese project directory contains an unknown repository")
+    expected_chinese_repositories = EXPECTED_REPOSITORIES - CHINESE_EXCLUDED_REPOSITORIES
+    actual_chinese_repositories = set(chinese_links)
+    if actual_chinese_repositories != expected_chinese_repositories:
+        missing = sorted(expected_chinese_repositories - actual_chinese_repositories)
+        unexpected = sorted(actual_chinese_repositories - expected_chinese_repositories)
+        fail(f"Chinese repository set mismatch; missing={missing}, unexpected={unexpected}")
 
     chinese_categories = list(
         re.finditer(r"^## .+ \((\d+)\)$", projects_zh, re.MULTILINE)
