@@ -1,6 +1,6 @@
 # 项目目录
 
-这里按实际用途整理了 **40 个公开项目**。从一个具体问题出发，点进仓库即可查看安装方式、示例和实现。
+这里按实际用途整理了 **41 个公开项目**。从一个具体问题出发，点进仓库即可查看安装方式、示例和实现。
 
 **许可证：** 请以每个仓库中的 `LICENSE` 文件为准。
 
@@ -11,8 +11,9 @@
 - [**duyu-chat-workbench**](https://github.com/duyuuu2159/duyu-chat-workbench) — 围绕 Duyu Chat 组织图片与视频工作流的本地工作台。*(JavaScript)*
 - [**snapfolio**](https://github.com/duyuuu2159/snapfolio) — 离线整理照片样片并分享轻量选片册，不必上传原图。*(JavaScript)*
 
-## 开发者工具与数据（10）
+## 开发者工具与数据（11）
 
+- [**cachelift**](https://github.com/duyuuu2159/cachelift) — 校验复制、目录联接与回滚，安全迁移 Windows 开发缓存。*(Python)*
 - [**branchglass**](https://github.com/duyuuu2159/branchglass) — 生成易读的 JSON 差异报告，把记录移动与内容变更分开呈现。*(JavaScript)*
 - [**envledger**](https://github.com/duyuuu2159/envledger) — 生成可复现的环境指纹，用于 CI、缺陷报告和环境漂移审计。*(Python)*
 - [**flowatlas**](https://github.com/duyuuu2159/flowatlas) — 用桑基图和流量审计说明每个单位去了哪里、在哪发生损耗。*(JavaScript)*

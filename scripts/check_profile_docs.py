@@ -11,7 +11,7 @@ QUALITY = ROOT / "QUALITY.md"
 PROJECTS = ROOT / "PROJECTS.md"
 BANNER = ROOT / "assets" / "profile-banner.svg"
 EXPECTED_REPOSITORIES = {
-    "branchglass", "captionforge", "chordharbor", "cuebreeze", "driftregatta",
+    "branchglass", "cachelift", "captionforge", "chordharbor", "cuebreeze", "driftregatta",
     "duyu-chat-workbench", "envledger", "faircoil", "flowatlas", "foldcrate",
     "foliofold", "frameport", "fridgeflow", "gridglyph", "inkmotion", "kerfwise",
     "lanternloop", "logweave", "loomlogic", "lorerail", "marginmap", "opensource-lab",
@@ -71,8 +71,8 @@ def main() -> None:
         missing = sorted(EXPECTED_REPOSITORIES - actual_repositories)
         unexpected = sorted(actual_repositories - EXPECTED_REPOSITORIES)
         fail(f"repository set mismatch; missing={missing}, unexpected={unexpected}")
-    if len(links) != 40:
-        fail(f"expected 40 curated repositories, found {len(links)}")
+    if len(links) != 41:
+        fail(f"expected 41 curated repositories, found {len(links)}")
 
     category_matches = list(
         re.finditer(r"^## .+[（(](\d+)[）)]$", projects, re.MULTILINE)

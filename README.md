@@ -22,7 +22,7 @@
 | [RepoMeter](https://github.com/duyuuu2159/repometer) | 对 Git 仓库设置体积预算，并用快照报告解释增长来源。 | Python · Git |
 | [FairCoil](https://github.com/duyuuu2159/faircoil) | 规划多轮座位，减少重复同桌，并导出路线卡。 | Python · 优化 |
 
-完整目录按使用场景整理了 **40 个公开项目**：[浏览项目目录](./PROJECTS.md)。
+完整目录按使用场景整理了 **41 个公开项目**：[浏览项目目录](./PROJECTS.md)。
 
 ## 工程原则
 
