@@ -4,6 +4,14 @@ I build small, useful software that stays understandable after the demo: local-f
 
 [简体中文](./README.zh-CN.md) · [中文项目目录](./PROJECTS.zh-CN.md) · [Project directory](./PROJECTS.md)
 
+## Start here
+
+| Experience | Technical depth |
+| :--- | :--- |
+| [**TopoQuilt**](https://github.com/duyuuu2159/topoquilt) — contour-map studio with editable layers and SVG/PNG export | [**CacheLift**](https://github.com/duyuuu2159/cachelift) — verified Windows cache relocation with rollback and a transaction journal |
+| [**PrismPress**](https://github.com/duyuuu2159/prismpress) — offline photo color separation and print preview | [**Yuchao**](https://github.com/duyuuu2159/yuchao) — local-first AI-agent session workspace backed by SQLite |
+| [**LanternLoop**](https://github.com/duyuuu2159/lanternloop) — closed-loop village puzzle with a deliberately small, cozy scope | [**OpenSourceLab**](https://github.com/duyuuu2159/opensource-lab) — 35 independent Python CLIs, standard-library-only and tested |
+
 ## Selected work
 
 <table>

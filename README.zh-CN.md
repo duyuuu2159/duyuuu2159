@@ -4,6 +4,14 @@
 
 [项目目录](PROJECTS.zh-CN.md) · [质量说明](QUALITY.md) · [English](README.md)
 
+## 从这里开始
+
+| 可以直接体验 | 技术深度 |
+| :--- | :--- |
+| [**TopoQuilt**](https://github.com/duyuuu2159/topoquilt) — 可编辑等高线海报，支持 SVG / PNG 导出 | [**CacheLift**](https://github.com/duyuuu2159/cachelift) — Windows 开发缓存迁移、校验、回滚与事务记录 |
+| [**PrismPress**](https://github.com/duyuuu2159/prismpress) — 离线照片色版分离与套印预览 | [**鱼巢 Yuchao**](https://github.com/duyuuu2159/yuchao) — 基于 SQLite 的本地优先 AI 会话工作台 |
+| [**LanternLoop**](https://github.com/duyuuu2159/lanternloop) — 点亮村庄的闭环谜题，范围小而完整 | [**OpenSourceLab**](https://github.com/duyuuu2159/opensource-lab) — 35 个独立 Python CLI，仅使用标准库并提供测试 |
+
 ## 离线工具箱
 
 <a href="https://github.com/duyuuu2159/duyuuu2159/raw/refs/heads/main/downloads/duyu-offline-zh.zip"><img src="./assets/toolbox.webp" width="100%" alt="离线工具箱首页，按用途排列 26 款工具与小游戏"></a>
