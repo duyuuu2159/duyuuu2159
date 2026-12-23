@@ -1,8 +1,8 @@
 # Project directory
 
-A curated map of 41 public projects. Browse by problem area, then open a repository for setup instructions, examples, and source.
+A curated map of 42 public projects. Browse by problem area, then open a repository for setup instructions, examples, and source.
 
-**License:** All 41 listed repositories currently declare the MIT License; see each repository's `LICENSE` file for the canonical terms.
+**License:** All 42 listed repositories currently declare the MIT License; see each repository's `LICENSE` file for the canonical terms.
 
 **Portfolio mix:** local-first apps · developer utilities · creative tools · practical planning · small games.
 
@@ -12,13 +12,14 @@ A curated map of 41 public projects. Browse by problem area, then open a reposit
 - [**snapfolio**](https://github.com/duyuuu2159/snapfolio) — Offline photo proofing: share a lightweight selection book without uploading your originals. *(JavaScript)*
 - [**yuchao**](https://github.com/duyuuu2159/yuchao) — Local-first workspace for browsing, searching, and organizing AI-agent sessions. *(TypeScript)*
 
-## Developer tools & data (10)
+## Developer tools & data (11)
 
 - [**branchglass**](https://github.com/duyuuu2159/branchglass) — Human-readable JSON diffs that separate moved records from changed content. *(JavaScript)*
+- [**cachelift**](https://github.com/duyuuu2159/cachelift) — Preview Windows developer cache moves, verify copies and keep a rollback option. *(Python)*
 - [**envledger**](https://github.com/duyuuu2159/envledger) — Reproducible environment fingerprinting for CI, bug reports, and drift audits. *(Python)*
 - [**flowatlas**](https://github.com/duyuuu2159/flowatlas) — Sankey diagrams and flow audits that show where every unit goes — and where it leaks. *(JavaScript)*
 - [**logweave**](https://github.com/duyuuu2159/logweave) — Align and merge text, JSONL, and gzip logs across clock offsets. *(Python)*
-- [**opensource-lab**](https://github.com/duyuuu2159/opensource-lab) — 21 standard-library Python command-line utilities in one tested monorepo *(Python)*
+- [**opensource-lab**](https://github.com/duyuuu2159/opensource-lab) — 35 standard-library Python command-line utilities in one tested monorepo *(Python)*
 - [**repometer**](https://github.com/duyuuu2159/repometer) — Git size budgets and snapshot reports that explain what made a repository heavier. *(Python)*
 - [**shelfdelta**](https://github.com/duyuuu2159/shelfdelta) — Compare directory snapshots to spot file growth and shrinkage. *(JavaScript)*
 - [**shoalpack**](https://github.com/duyuuu2159/shoalpack) — Bundle multiple repositories into a checksum-verified source archive with bilingual indexes. *(Python)*
