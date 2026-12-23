@@ -3,7 +3,6 @@ from __future__ import annotations
 import hashlib
 import re
 import sys
-import xml.etree.ElementTree as ET
 from pathlib import Path
 from zipfile import ZipFile
 
@@ -13,7 +12,6 @@ QUALITY = ROOT / "QUALITY.md"
 PROJECTS = ROOT / "PROJECTS.md"
 PROJECTS_ZH = ROOT / "PROJECTS.zh-CN.md"
 README_ZH = ROOT / "README.zh-CN.md"
-BANNER = ROOT / "assets" / "profile-banner.svg"
 EXPECTED_REPOSITORIES = {
     "branchglass", "cachelift", "captionforge", "chordharbor", "cuebreeze", "driftregatta",
     "duyu-chat-workbench", "envledger", "faircoil", "flowatlas", "foldcrate",
@@ -69,7 +67,7 @@ def main() -> None:
     projects_zh = PROJECTS_ZH.read_text(encoding="utf-8")
     check_downloads(readme, readme_zh)
 
-    for expected in ("./assets/profile-banner.svg", "./QUALITY.md", "./PROJECTS.md"):
+    for expected in ("./assets/hero-en.webp", "./QUALITY.md", "./PROJECTS.md"):
         if expected not in readme:
             fail(f"README is missing link {expected}")
     for expected in ("[项目目录](PROJECTS.zh-CN.md)", "[质量说明](QUALITY.md)"):
@@ -80,10 +78,22 @@ def main() -> None:
     if "currently declare the MIT License" not in projects:
         fail("project directory is missing its license note")
 
-    try:
-        ET.parse(BANNER)
-    except (ET.ParseError, OSError) as exc:
-        fail(f"banner SVG is invalid: {exc}")
+    if "./assets/hero-zh.webp" not in readme_zh:
+        fail("Chinese README is missing its banner")
+    used: set[Path] = set()
+    for doc in (readme, readme_zh):
+        for tag in re.findall(r"<img [^>]+>", doc):
+            source = re.search(r'src="\./(assets/[a-z0-9/-]+\.webp)"', tag)
+            if not source or not re.search(r'alt="[^"]+"', tag):
+                fail(f"image needs a local WebP source and alt text: {tag}")
+            image = ROOT / source.group(1)
+            header = image.read_bytes()[:12] if image.is_file() else b""
+            if header[:4] != b"RIFF" or header[8:] != b"WEBP":
+                fail(f"missing or invalid image: {source.group(1)}")
+            used.add(image)
+    unused = set((ROOT / "assets").rglob("*.webp")) - used
+    if unused:
+        fail(f"unused images: {sorted(path.name for path in unused)}")
 
     project_pattern = re.compile(
         r"^- \[\*\*(?P<name>[a-z0-9-]+)\*\*\]"
