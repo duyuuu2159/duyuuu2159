@@ -6,7 +6,7 @@ I build small, useful software that stays understandable after the demo: local-f
 
 ## Start here
 
-| Experience | Technical depth |
+| Interactive work (run locally) | Technical depth |
 | :--- | :--- |
 | [**TopoQuilt**](https://github.com/duyuuu2159/topoquilt) — contour-map studio with editable layers and SVG/PNG export | [**CacheLift**](https://github.com/duyuuu2159/cachelift) — verified Windows cache relocation with rollback and a transaction journal |
 | [**PrismPress**](https://github.com/duyuuu2159/prismpress) — offline photo color separation and print preview | [**Yuchao**](https://github.com/duyuuu2159/yuchao) — local-first AI-agent session workspace backed by SQLite |

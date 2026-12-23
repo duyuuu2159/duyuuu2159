@@ -6,7 +6,7 @@
 
 ## 从这里开始
 
-| 可以直接体验 | 技术深度 |
+| 可运行作品（本地打开） | 技术深度 |
 | :--- | :--- |
 | [**TopoQuilt**](https://github.com/duyuuu2159/topoquilt) — 可编辑等高线海报，支持 SVG / PNG 导出 | [**CacheLift**](https://github.com/duyuuu2159/cachelift) — Windows 开发缓存迁移、校验、回滚与事务记录 |
 | [**PrismPress**](https://github.com/duyuuu2159/prismpress) — 离线照片色版分离与套印预览 | [**鱼巢 Yuchao**](https://github.com/duyuuu2159/yuchao) — 基于 SQLite 的本地优先 AI 会话工作台 |
