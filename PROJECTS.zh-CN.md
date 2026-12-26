@@ -1,12 +1,19 @@
-# Duyu 开源项目目录
+# 鱼与瑜 · 44 个项目
 
-这里汇总 42 个公开项目，按用途浏览；安装方式、示例、当前状态与许可请以各仓库说明为准。
+[回到主页](README.zh-CN.md) · [English](PROJECTS.md) · [打开上河图](https://duyuuu2159.github.io/git-shanghetu/)
 
-## 本地优先与 AI 工作区 (3)
+[工作台](#workspaces) · [开发](#code) · [日程](#planning) · [创作](#media) · [游戏](#play) · [手工](#making)
 
-- [**duyu-chat-workbench**](https://github.com/duyuuu2159/duyu-chat-workbench) — 围绕 Duyu Chat 组织图像与视频工作流的本地工作台。*(JavaScript)*
+<a name="workspaces"></a>
+
+## 本地优先与 AI 工作区 (4)
+
+- [**yuguang-canvas**](https://github.com/duyuuu2159/yuguang-canvas) — 鱼光画布：连接照片、便签和视频，再按顺序放映。 *(JavaScript)*
+- [**duyu-chat-workbench**](https://github.com/duyuuu2159/duyu-chat-workbench) — 现有 Duyu Chat 站点的图像与视频工作台集成包，附静态预览。 *(JavaScript)*
 - [**snapfolio**](https://github.com/duyuuu2159/snapfolio) — 离线整理照片并分享轻量选片册，不上传原图。*(JavaScript)*
 - [**yuchao**](https://github.com/duyuuu2159/yuchao) — 本地浏览、搜索和整理智能体会话的工作区。*(TypeScript)*
+
+<a name="code"></a>
 
 ## 开发工具与数据 (11)
 
@@ -22,6 +29,8 @@
 - [**shoalpack**](https://github.com/duyuuu2159/shoalpack) — 把多个仓库打包为源码合集，生成双语目录和文件校验清单。*(Python)*
 - [**stackgarden**](https://github.com/duyuuu2159/stackgarden) — 按完整调用路径比较 CPU 火焰图，拆分自身耗时与子调用耗时。*(JavaScript)*
 
+<a name="planning"></a>
+
 ## 计划与执行 (4)
 
 - [**cuebreeze**](https://github.com/duyuuu2159/cuebreeze) — 用双窗提词器练习定时讲稿，并查看彩排节奏报告。*(JavaScript)*
@@ -29,8 +38,11 @@
 - [**takeboard**](https://github.com/duyuuu2159/takeboard) — 现场超时后重排流程，找出最晚且安全的删减点。*(Python)*
 - [**weekwheel**](https://github.com/duyuuu2159/weekwheel) — 跨时区安排会议，尽量减少所有参与者的深夜工作。*(JavaScript)*
 
-## 创作与媒体工具 (12)
+<a name="media"></a>
 
+## 创作与媒体工具 (13)
+
+- [**git-shanghetu**](https://github.com/duyuuu2159/git-shanghetu) — Git 上河图：把公开仓库画成一条可漫游的宋代街市。 *(JavaScript)*
 - [**captionforge**](https://github.com/duyuuu2159/captionforge) — 用双锚点校准字幕时间轴，检查阅读速度并导出报告。*(Python)*
 - [**chordharbor**](https://github.com/duyuuu2159/chordharbor) — 反向检索吉他和弦指型，并组合更顺畅的和弦进行。*(JavaScript)*
 - [**frameport**](https://github.com/duyuuu2159/frameport) — 为本地视频制作分镜，记录时间码、抽帧与制作备注。*(JavaScript)*
@@ -44,6 +56,8 @@
 - [**timbregrove**](https://github.com/duyuuu2159/timbregrove) — 在轻量音效工作台中叠加可复现的自然声与合成声。*(JavaScript)*
 - [**tracklens**](https://github.com/duyuuu2159/tracklens) — 试听波形切点，并按精确音频帧边界拆分 WAV。*(JavaScript)*
 
+<a name="play"></a>
+
 ## 游戏与学习 (5)
 
 - [**driftregatta**](https://github.com/duyuuu2159/driftregatta) — 根据风向标规划航线，让三艘船穿越交错路径。*(JavaScript)*
@@ -51,6 +65,8 @@
 - [**lanternloop**](https://github.com/duyuuu2159/lanternloop) — 一笔画成闭合路径，点亮村庄并走过四季。*(JavaScript)*
 - [**loomlogic**](https://github.com/duyuuu2159/loomlogic) — 对照列计数与环的位置，解开织带主题逻辑谜题。*(JavaScript)*
 - [**recallpier**](https://github.com/duyuuu2159/recallpier) — 离线复习抽认卡并分享卡组，不分享个人学习记录。*(JavaScript)*
+
+<a name="making"></a>
 
 ## 制作、地图与手工 (7)
 
@@ -64,4 +80,63 @@
 
 ---
 
-项目安装、示例和发布状态会变化，请查看对应仓库的 README 与测试结果。
+<details>
+<summary>展开看六个项目的界面</summary>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/duyuuu2159/inkmotion"><img src="./assets/work/inkmotion-zh.webp" width="100%" alt="Inkmotion · 逐帧画一条锦鲤。"></a>
+
+**[Inkmotion](https://github.com/duyuuu2159/inkmotion)**<br>逐帧画一条锦鲤。
+
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/duyuuu2159/prismpress"><img src="./assets/work/prismpress-zh.webp" width="100%" alt="PrismPress · 拆成色版再试套印。"></a>
+
+**[PrismPress](https://github.com/duyuuu2159/prismpress)**<br>拆成色版再试套印。
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/duyuuu2159/driftregatta"><img src="./assets/work/driftregatta-zh.webp" width="100%" alt="Drift Regatta · 换个风向，让三艘船靠岸。"></a>
+
+**[Drift Regatta](https://github.com/duyuuu2159/driftregatta)**<br>换个风向，让三艘船靠岸。
+
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/duyuuu2159/reliefmint"><img src="./assets/work/reliefmint-zh.webp" width="100%" alt="ReliefMint · 用照片做一块可打印的浮雕。"></a>
+
+**[ReliefMint](https://github.com/duyuuu2159/reliefmint)**<br>用照片做一块可打印的浮雕。
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/duyuuu2159/foldcrate"><img src="./assets/work/foldcrate-zh.webp" width="100%" alt="FoldCrate · 输入尺寸，得到纸盒展开图。"></a>
+
+**[FoldCrate](https://github.com/duyuuu2159/foldcrate)**<br>输入尺寸，得到纸盒展开图。
+
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/duyuuu2159/frameport"><img src="./assets/work/frameport-zh.webp" width="100%" alt="FramePort · 从视频中选择关键帧。"></a>
+
+**[FramePort](https://github.com/duyuuu2159/frameport)**<br>从视频中选择关键帧。
+
+</td>
+</tr>
+</table>
+
+</details>
+
+<details>
+<summary>中文离线工具箱</summary>
+
+<a href="https://github.com/duyuuu2159/duyuuu2159/raw/refs/heads/main/downloads/duyu-offline-zh.zip"><img src="./assets/toolbox.webp" width="100%" alt="中文离线工具箱"></a>
+
+</details>
+
+[中文离线工具箱 · ZIP](https://github.com/duyuuu2159/duyuuu2159/raw/refs/heads/main/downloads/duyu-offline-zh.zip) · [SHA-256](https://github.com/duyuuu2159/duyuuu2159/blob/main/downloads/duyu-offline-zh.zip.sha256)
+
+这 44 个项目均标注 MIT 许可。具体条款及第三方素材许可请查看各仓库。

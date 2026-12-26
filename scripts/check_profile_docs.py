@@ -13,6 +13,7 @@ PROJECTS = ROOT / "PROJECTS.md"
 PROJECTS_ZH = ROOT / "PROJECTS.zh-CN.md"
 README_ZH = ROOT / "README.zh-CN.md"
 EXPECTED_REPOSITORIES = {
+    "git-shanghetu", "yuguang-canvas",
     "branchglass", "cachelift", "captionforge", "chordharbor", "cuebreeze", "driftregatta",
     "duyu-chat-workbench", "envledger", "faircoil", "flowatlas", "foldcrate",
     "foliofold", "frameport", "fridgeflow", "gridglyph", "inkmotion", "kerfwise",
@@ -81,17 +82,26 @@ def main() -> None:
     if "./assets/hero-zh.webp" not in readme_zh:
         fail("Chinese README is missing its banner")
     used: set[Path] = set()
-    for doc in (readme, readme_zh):
-        for tag in re.findall(r"<img [^>]+>", doc):
-            source = re.search(r'src="\./(assets/[a-z0-9/-]+\.webp)"', tag)
-            if not source or not re.search(r'alt="[^"]+"', tag):
-                fail(f"image needs a local WebP source and alt text: {tag}")
+    for doc in (readme, readme_zh, projects, projects_zh):
+        for tag in re.findall(r"<(?:img|source) [^>]+>", doc):
+            source = re.search(r'(?:src|srcset)="\./(assets/[a-z0-9/-]+\.(?:webp|svg))"', tag)
+            if not source or (tag.startswith("<img") and not re.search(r'alt="[^"]+"', tag)):
+                fail(f"missing local source or alt text: {tag}")
             image = ROOT / source.group(1)
             header = image.read_bytes()[:12] if image.is_file() else b""
-            if header[:4] != b"RIFF" or header[8:] != b"WEBP":
-                fail(f"missing or invalid image: {source.group(1)}")
+            if image.suffix == ".webp":
+                if header[:4] != b"RIFF" or header[8:] != b"WEBP":
+                    fail(f"invalid WebP: {image.name}")
+            elif not header.startswith(b"<svg "):
+                fail(f"invalid SVG: {image.name}")
             used.add(image)
-    unused = set((ROOT / "assets").rglob("*.webp")) - used
+    for doc in (readme, readme_zh, projects, projects_zh):
+        if str(len(EXPECTED_REPOSITORIES)) not in doc:
+            fail("project count is out of date")
+        for anchor in re.findall(r"\]\(#([a-z-]+)\)", doc):
+            if f'<a name="{anchor}"></a>' not in doc:
+                fail(f"missing navigation anchor: {anchor}")
+    unused = {p for p in (ROOT / "assets").rglob("*") if p.suffix in {".webp", ".svg"}} - used
     if unused:
         fail(f"unused images: {sorted(path.name for path in unused)}")
 

@@ -1,27 +1,18 @@
-# Quality notes
+# How I check the projects · 验证说明
 
-This portfolio is built around a simple promise: a project should be useful before it is impressive, and trustworthy before it is clever.
+[Projects](PROJECTS.md) · [中文目录](PROJECTS.zh-CN.md)
 
 ## Reliability snapshot
 
-- **[FridgeFlow](https://github.com/duyuuu2159/fridgeflow)** — browser app with offline-first behavior, a PWA shell, and a Node 24/26 test matrix.
-- **[EnvLedger](https://github.com/duyuuu2159/envledger)** — reproducible environment fingerprints with a Python 3.12/3.13/3.14 CI matrix.
-- **[Yuchao](https://github.com/duyuuu2159/yuchao)** — local-first TypeScript workspace backed by SQLite, with CI and release workflows.
-- **[RepoMeter](https://github.com/duyuuu2159/repometer)** — deterministic Git snapshot reports for repository size budgets.
+| What to check | Where to start |
+| --- | --- |
+| The 26 offline apps | Run `python scripts/check_profile_docs.py` here. It checks the ZIP, SHA-256, inventory, local artwork and both project directories. It does not launch the apps. |
+| The river scroll | In [Git 上河图](https://github.com/duyuuu2159/git-shanghetu), run `node --test`. Render a local example with `node cli.js zhang-zeduan --sample`. |
+| Agent histories | In [AgentNest](https://github.com/duyuuu2159/yuchao), use the demo dataset before indexing personal sessions. |
+| File moves | In [CacheLift](https://github.com/duyuuu2159/cachelift), use the preview first. Test moves and rollback on disposable data. |
 
-## Verification style
+在本仓库运行 `python scripts/check_profile_docs.py`，可核对中英文目录、图片和工具箱压缩包。它不会运行 26 个应用。各仓库的测试范围、平台限制和当前状态以对应的文档及检查记录为准。
 
-1. Keep fixtures small and inspectable.
-2. Make the same input produce the same useful output.
-3. Prefer local data and explicit exports over hidden services.
-4. Document the failure mode, not just the happy path.
-5. Treat CI as a product feature: fast feedback, pinned actions, readable logs.
+## Artwork
 
-## Start with one problem
-
-- Need a browser tool? Try **FridgeFlow**.
-- Need a CLI for debugging a machine? Try **EnvLedger**.
-- Need to understand repository growth? Try **RepoMeter**.
-- Need to organize AI-agent sessions locally? Try **Yuchao**.
-
-Every project is MIT-licensed unless its repository says otherwise. Issues with a minimal reproduction are especially welcome.
+The jumping koi adapts twelve frames of **Rising Tide** from [Inkmotion](https://github.com/duyuuu2159/inkmotion) ([license](assets/license-inkmotion.txt)). The river panoramas are snapshots generated with [Git 上河图](https://github.com/duyuuu2159/git-shanghetu) from a selection of public repositories ([license](assets/license-git-shanghetu.txt)). Screenshots show the linked projects; [Yuguang Canvas](assets/license-yuguang-canvas.txt) is shown in Chinese.
