@@ -1,0 +1,52 @@
+{
+  "products": [
+    "git-shanghetu",
+    "yuchao",
+    "yuguang-canvas",
+    "duyu-chat-workbench"
+  ],
+  "offline": [
+    "branchglass",
+    "chordharbor",
+    "cuebreeze",
+    "driftregatta",
+    "flowatlas",
+    "foldcrate",
+    "foliofold",
+    "frameport",
+    "fridgeflow",
+    "gridglyph",
+    "inkmotion",
+    "lanternloop",
+    "loomlogic",
+    "lorerail",
+    "prismpress",
+    "pulseweft",
+    "recallpier",
+    "reliefmint",
+    "shelfdelta",
+    "snapfolio",
+    "springyard",
+    "stackgarden",
+    "timbregrove",
+    "topoquilt",
+    "tracklens",
+    "weekwheel"
+  ],
+  "cli": [
+    "opensource-lab",
+    "cachelift",
+    "captionforge",
+    "envledger",
+    "faircoil",
+    "kerfwise",
+    "logweave",
+    "marginmap",
+    "repometer",
+    "ridgeprint",
+    "sheetstitch",
+    "shoalpack",
+    "takeboard",
+    "tileloom"
+  ]
+}
